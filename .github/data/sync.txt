@@ -1,8 +1,14 @@
 
 
+<<<<<<< b5f543164551a5532223905b67e1822fef8ca4f6
 Becareful: 
 
 If you use `arch: riscv64`, you can only use `sync: scp` for now.
+=======
+Note:
+
+Where the table above lists `nfs` first (every `powerpc64` release, for example, whose image ships no `rsync`), the workspace is an `nfs` mount by default, with the `chown` / `chgrp` limits described above. Set `sync: scp` or `sync: tar` to get a copy on the VM's own disk instead.
+>>>>>>> 8809dce9228878e722c7b8cecae98eb6dd6a6f11
 
 
 
