@@ -1,4 +1,5 @@
 name: 'FreeBSD-vm'
+author: step-security
 description: 'Test in a real FreeBSD virtual machine on GitHub Actions -- QEMU-powered, with SSH and two-way folder sync'
 inputs:
   osname:

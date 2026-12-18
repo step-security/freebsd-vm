@@ -514,7 +514,7 @@ function isSlowEmulatedArch(arch) {
 // identical push to almalinux x86_64 -- same rsync build, same XFS -- is clean.
 // Debian ppc64le is clean too, so it is this rsync build, not the architecture.
 function rsyncOmitsTimes(osName, arch) {
-  return arch === 'ppc64le' && (osName === 'almalinux' || osName === 'rocky');
+  return arch === 'ppc64le' && (osName === 'almalinux' || osName === 'rockylinux');
 }
 
 // ssh transport handed to rsync for slow emulated guests: stay connected
@@ -920,7 +920,7 @@ async function main() {
     // builder release list, used when the direct image URL probe fails) are
     // authenticated. Unauthenticated api.github.com calls are limited per
     // IP, and a hosted runner shares its IP with many other jobs; one
-    // exhausted limit surfaced as "Unsupported OS" (freebsd-vm#163).
+    // exhausted limit surfaced as "Unsupported OS".
     const githubToken = core.getInput("token");
 
     const work = path.join(process.env["HOME"], "work");

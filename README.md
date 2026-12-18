@@ -20,28 +20,47 @@ All the supported releases are here:
 
 
 
-| Release | x86_64 | aarch64(arm64) | riscv64 | powerpc64 |
-|---------|---------|---------|---------|---------|
-| 15.1 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) |
-| 15.0 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) |
-| 14.5 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 14.4 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 14.3 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 14.2 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 14.1 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 14.0 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 13.5 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 13.4 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | —[^rv-stub] | ✅ (nfs,scp,tar) |
-| 13.3 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 13.2 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
-| 12.4 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | —[^rv-none] | —[^ppc-panic] |
-| 11.4 | ✅ (rsync,scp,sshfs,nfs,tar) | — | — | — |
-| 10.4 | ✅ (rsync,scp,sshfs,nfs,tar) | — | — | — |
+| Release | x86_64 | aarch64(arm64) | riscv64 | powerpc64 | ppc64le |
+|---------|---------|---------|---------|---------|---------|
+| 15.2 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
+| 15.2-zfs | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | — | — |
+| 15.1 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
+| 15.1-zfs | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | —[^ppc-zfs] | —[^ppc-zfs] |
+| 15.0 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 15.0-zfs | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | —[^ppc-zfs] | —[^ppc-zfs] |
+| 14.5 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) |
+| 14.4 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 14.3 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 14.2 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 14.1 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 14.0 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 13.5 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 13.4 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | —[^rv-stub] | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 13.3 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 13.2 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | ✅ (nfs,scp,tar) | —[^ppc64le-slof] |
+| 12.4 | ✅ (rsync,scp,sshfs,nfs,tar) | ✅ (nfs,scp,tar) | —[^rv-none] | —[^ppc-panic] | —[^ppc64le-none] |
+| 11.4 | ✅ (rsync,scp,sshfs,nfs,tar) | — | — | — | — |
+| 10.4 | ✅ (rsync,scp,sshfs,nfs,tar) | — | — | — | — |
 
 <!-- arch-label: aarch64 = aarch64(arm64) -->
 <!-- absent: 13.4-riscv64 rv-stub -->
 <!-- absent: 12.4-riscv64 rv-none -->
 <!-- absent: 12.4-powerpc64 ppc-panic -->
+<!-- absent: 15.0-zfs-powerpc64 ppc-zfs -->
+<!-- absent: 15.1-zfs-powerpc64 ppc-zfs -->
+<!-- absent: 12.4-ppc64le ppc64le-none -->
+<!-- absent: 13.2-ppc64le ppc64le-slof -->
+<!-- absent: 13.3-ppc64le ppc64le-slof -->
+<!-- absent: 13.4-ppc64le ppc64le-slof -->
+<!-- absent: 13.5-ppc64le ppc64le-slof -->
+<!-- absent: 14.0-ppc64le ppc64le-slof -->
+<!-- absent: 14.1-ppc64le ppc64le-slof -->
+<!-- absent: 14.2-ppc64le ppc64le-slof -->
+<!-- absent: 14.3-ppc64le ppc64le-slof -->
+<!-- absent: 14.4-ppc64le ppc64le-slof -->
+<!-- absent: 15.0-ppc64le ppc64le-slof -->
+<!-- absent: 15.0-zfs-ppc64le ppc-zfs -->
+<!-- absent: 15.1-zfs-ppc64le ppc-zfs -->
 <!-- desktop-header: FreeBSD desktop images (x86_64): -->
 
 <!-- shelved: 16.0 -->
@@ -49,6 +68,17 @@ All the supported releases are here:
 [^rv-none]: riscv64 first became a FreeBSD release architecture in 13.0, so there is no 12.4 riscv64 image to build.
 [^rv-stub]: The upstream 13.4 riscv64 `qcow2.xz` on the FreeBSD archive mirror is a broken 32-byte stub rather than a real disk image, so this target cannot be built.
 [^ppc-panic]: FreeBSD 12.x powerpc64 panics in early boot under QEMU pseries -- its PAPR hash-MMU backend hard-requires 16 MiB large pages, which QEMU advertises only when guest RAM is backed by host huge pages. Reworked in FreeBSD 13.0, so 13.2+ powerpc64 build fine; 12.4 (EOL) is dropped.
+[^ppc-zfs]: FreeBSD publishes no powerpc64 or powerpc64le VM image, and the powerpc64 and ppc64le images here are installed from the ISO with bsdinstall's default UFS layout, so there is no ZFS-root image for either.
+[^ppc64le-none]: powerpc64le first became a FreeBSD release architecture in 13.0, so there is no 12.4 ppc64le image to build.
+[^ppc64le-slof]: SLOF before qemu-slof-20260627 (the version QEMU 11.1.0 bundles) byte-swaps the 32 bytes after the last program header of the FreeBSD powerpc64le loader. The loader is padded against it from 14.5 and 15.1 on (freebsd-src 424089a0fc), so earlier powerpc64le releases do not boot.
+
+> **Note:** Every image in the table above has a UFS root, 15.x included
+> (built from upstream's `-ufs` VM images), except the `-zfs` releases
+> (`15.0-zfs`, `15.1-zfs`, ...): those are the same 15.x images built from
+> upstream's `-zfs` VM images, for a ZFS root. The 15.x desktop images
+> (`-xfce`, `-gnome`, `-kde6`) are built from the `-zfs` images too. No
+> image with a UFS root loads `zfs.ko` at boot; `zpool` and `zfs` load it
+> on first use.
 
 > **Note:** The 15.x riscv64 images install their packages from
 > [anyvm-org/freebsd-pkg-repo](https://github.com/anyvm-org/freebsd-pkg-repo),
@@ -79,7 +109,7 @@ repo's GitHub Actions. Most releases start from the official FreeBSD
 VM images (`.qcow2.xz`) published by the FreeBSD project; the builder
 boots the image in QEMU, enables ssh, pre-installs the packages listed
 in the conf, and exports the disk as a compressed qcow2 image.
-Architectures with no official VM image (powerpc64) are instead
+Architectures with no official VM image (powerpc64 and ppc64le) are instead
 installed unattended from the official FreeBSD release installer ISOs.
 
 Upstream media (see https://www.freebsd.org/where/):
@@ -136,7 +166,7 @@ jobs:
 ```
 
 
-The latest major version is: `v1`, which is the most recommended to use. (You can also use the latest full version: `v1.5.9`)  
+The latest major version is: `v1`, which is the most recommended to use. (You can also use the latest full version: `v1.6.0`)  
 
 
 If you are migrating from the previous `v0`, please change the `runs-on: ` to `runs-on: ubuntu-latest`
@@ -164,7 +194,7 @@ The default login shell in FreeBSD(before 14.0) is `tcsh`.  https://docs.freebsd
 
 ## 2. Share code
 
-The code is shared from the host to the VM via `rsync` by default, you can choose to use `sshfs` or `nfs` or `scp` to share code instead.
+The code is shared from the host to the VM via the first sync method listed for your release and architecture in the table above (`rsync` for most of them), you can choose to use `sshfs` or `nfs` or `scp` to share code instead.
 
 
 ```yaml
@@ -207,11 +237,14 @@ When using a copy based sync method (`rsync`, `scp`, `tar` or `9p`), you can def
 ```
 
 
+With `sync: nfs` the workspace is a mount of the runner's directory, and every user in the VM, root included, is mapped to the runner's user on the host (GNU Hurd excepted). So `chown` / `chgrp` on files in the workspace fail with `Operation not permitted`, and so does `tar -x` as root on an archive that stores another owner (e.g. `uid 0`), because it tries to restore that owner. Use a copy based method (`rsync`, `scp` or `tar`), which puts the files on the VM's own disk, or extract with `tar --no-same-owner`.
 
 
-Becareful: 
 
-If you use `arch: riscv64`, you can only use `sync: scp` for now.
+
+Note:
+
+Where the table above lists `nfs` first (every `powerpc64` release, for example, whose image ships no `rsync`), the workspace is an `nfs` mount by default, with the `chown` / `chgrp` limits described above. Set `sync: scp` or `sync: tar` to get a copy on the VM's own disk instead.
 
 
 
@@ -269,7 +302,7 @@ The VM is using all the cpu cores of the host by default, you can use `cpu` opti
 
 ## 5. Select release
 
-It uses [the FreeBSD 15.1](conf/default.release.conf) by default, you can use `release` option to use another version of FreeBSD:
+It uses [the FreeBSD 15.2](conf/default.release.conf) by default, you can use `release` option to use another version of FreeBSD:
 
 ```yaml
 ...

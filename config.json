@@ -5,8 +5,13 @@
   "action_type": "node",
   "upstream": {
     "repository": "vmactions/freebsd-vm",
-    "synced_tag": "v1.5.9",
-    "synced_commit": "c46abacb49f09938ca4e1702d15d836285d694cc",
+    "synced_tag": "v1.6.1",
+    "synced_commit": "ce0e1b31d546d0c27ad43c9ec18f10bca2487915",
     "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
   }
 }

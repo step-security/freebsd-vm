@@ -1,6 +1,7 @@
 {
-  "name": "vmactions-FreeBSD",
-  "version": "1.5.9",
+  "name": "@step-security/vmactions-FreeBSD",
+  "private": true,
+  "version": "1.6.0",
   "description": "GitHub actions for FreeBSD",
   "type": "module",
   "main": "index.js",
@@ -14,21 +15,26 @@
     "FreeBSD"
   ],
   "author": "step-security",
+  "publisher": "step-security",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/step-security/freebsd-vm/issues"
   },
   "homepage": "https://github.com/step-security/freebsd-vm#readme",
   "scripts": {
-    "build":"ncc build index.js -o dist/"
+    "build": "ncc build index.js -o dist/"
   },
   "dependencies": {
     "@actions/cache": "^6.0.0",
     "@actions/core": "^3.0.0",
     "@actions/exec": "^3.0.0",
-    "axios": "^1.18.1"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.44.1"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }
